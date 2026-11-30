@@ -8,6 +8,7 @@ if(strlen($_SESSION['ad_id'])==0)
 		$extra="index.php";
 		$_SESSION["ad_id"]="";
 		header("Location: http://$host$uri/$extra");
+		exit();
 	}
 }
 ?>
